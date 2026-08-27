@@ -11,8 +11,7 @@
 
 ## 🚀 Live Demo
 
-- **Live Application:** [https://id-preview--6915497f-9bf6-4484-87c1-acc52637d212.lovable.app/](https://id-preview--6915497f-9bf6-4484-87c1-acc52637d212.lovable.app/)
-
+- **Live Application:** [https://synth-and-schedule.lovable.app](https://synth-and-schedule.lovable.app)
 ---
 
 ## 📌 Problem Statement & Overview
